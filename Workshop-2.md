@@ -1,5 +1,5 @@
 
-# Workshop 2: Let's build plug an embedding to the chatbot
+# Let's build plug an embedding to the chatbot
 
 ## Step 1: Start depednencies
 
