@@ -4,7 +4,8 @@
 
 We still use the same embedding API and its vector database. 
 
-But this time, the vector database is also prepared with embeddings of ~4,000 dummy medical records.
+But this time, the vector database is also prepared with embedding of ~4,000 dummy medical records.
+It has patient description, categories, doctor's transcription, and in some case it also include prescription medicines.
 
 Run the following command to start the API.
 
@@ -40,4 +41,10 @@ Let's modify the `search` function to include the search results. Replace the `e
     embeddings = [GetTextResponse(**item) for item in response_json]
 ```
 
-Now we have the embeddings results. Let's see the search results in the search page.
+Now we have the embeddings results. Let's see the search results in the search page by trying the search term...
+
+```
+women patients with problems in digestive system
+```
+
+Or try to search for any medical condition.
