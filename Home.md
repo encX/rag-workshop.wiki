@@ -1,5 +1,7 @@
 Welcome to the rag-workshop wiki!
 
+[byoai-v2.pdf](https://github.com/user-attachments/files/16560825/byoai-v2.pdf)
+
 # Workshop 1: Let's build a simple chatbot
 
 Generate a API token from [OpenAI's dashboard](https://platform.openai.com/api-keys) and set it to the `OPENAI_API_KEY` variable in `.env`.
