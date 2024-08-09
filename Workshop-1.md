@@ -1,4 +1,4 @@
-# Workshop 1: Let's build a simple chatbot
+# Let's build a simple chatbot
 
 Generate a API token from [OpenAI's dashboard](https://platform.openai.com/api-keys) and set it to the `OPENAI_API_KEY` variable in `.env`.
 
