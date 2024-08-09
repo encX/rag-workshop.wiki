@@ -23,6 +23,8 @@ fastapi dev search_web
 
 You should have the search UI running at `http://localhost:8000`.
 
+If you try searching now. You should only see the empty result as it's not connected with the embedding API yet.
+
 
 ## Step 3: Implement search
 
