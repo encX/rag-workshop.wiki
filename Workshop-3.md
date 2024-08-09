@@ -1,4 +1,4 @@
-# Workshop 3: Let's do search
+# Let's do search
 
 ## Step 1: Start dependencies
 
