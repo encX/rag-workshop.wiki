@@ -1,5 +1,7 @@
 # Let's do search
 
+Make sure to finish workshop 1 and 2 first, or you can switch to branch `pre-workshop-3` to start from the check point.
+
 ## Step 1: Start dependencies
 
 We still use the same embedding API and its vector database. 
