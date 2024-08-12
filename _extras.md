@@ -7,7 +7,7 @@ As you can see [here](https://github.com/encX/rag-workshop/blob/pre-workshop-3.5
 
 If you want to try to change the embedding model to something else. You need to also adjust the vector size accordingly.
 
-> Explore more embedding models from [OpenAI](https://platform.openai.com/docs/guides/embeddings) or [VoyageAI](https://www.voyageai.com/)
+> Explore more embedding models from [OpenAI](https://platform.openai.com/docs/guides/embeddings) or [VoyageAI](https://www.voyageai.com/) or [Mistral AI](https://docs.mistral.ai/capabilities/embeddings/)
 
 
 ### Chat completion model
