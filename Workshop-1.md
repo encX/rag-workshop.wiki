@@ -2,6 +2,8 @@
 
 Generate a API token from [OpenAI's dashboard](https://platform.openai.com/api-keys) and set it to the `OPENAI_API_KEY` variable in `.env`.
 
+Make sure you are on the branch `main`.
+
 Then, run the following command to start the chatbot UI.
 
 ```bash
