@@ -1,5 +1,7 @@
 # Read and dump knowledge into embedding API
 
+Make sure to finish workshop 1, 2, and 3 first, or you can switch to branch `pre-workshop-3.5` to start from the check point.
+
 ## Step 1: Start dependencies
 
 Now back to the empty vector database as we are dumping the knowledge into the database oueselves this time.
