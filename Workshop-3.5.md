@@ -54,6 +54,8 @@ Let's run
 PYTHONPATH=$(pwd) python retriever/index.py
 ```
 
+> `PYTHONPATH` env is required as the code provided above utilizes code from other module
+
 You should see the ingestion results
 ```
 filename: 1.yaml status: 200
