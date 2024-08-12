@@ -1,5 +1,6 @@
-
 # Let's build plug an embedding to the chatbot
+
+Make sure to finish workshop 1 first, or you can switch to branch `pre-workshop-2` to start from the check point.
 
 ## Step 1: Start depednencies
 
