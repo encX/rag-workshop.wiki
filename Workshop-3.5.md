@@ -89,3 +89,6 @@ I encourage you to experiment with the code, modify the order of messages, adjus
 Remember, the true power lies in applying these concepts creatively to your unique use cases. Continuous learning and experimentation will keep you ahead in the rapidly evolving AI landscape.
 
 Thank you for your active participation. We wish you success in creating innovative solutions with the knowledge you've acquired here.
+
+
+## [See extra info here, it might be useful](https://github.com/encX/rag-workshop/wiki/_extras)
