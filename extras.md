@@ -1,0 +1,10 @@
+## Technical notes
+
+### Embedding model
+
+Embedding in this workshop is based on OpenAI's `text-embedding-3-small` which requires 1,536 dimensions of vector.
+As you can see [here](https://github.com/encX/rag-workshop/blob/pre-workshop-3.5/embedding_api/storage.py#L21) in the database initialization. 
+
+If you want to try to change the embedding model to something else. You need to also adjust the vector size accordingly.
+
+> Explore more embedding models from [OpenAI](https://platform.openai.com/docs/guides/embeddings) or [VoyageAI](https://www.voyageai.com/)
