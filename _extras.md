@@ -12,4 +12,6 @@ If you want to try to change the embedding model to something else. You need to 
 
 ### Chat completion model
 
-This workshop uses OpenAI's `gpt-4o-mini` for it's speed. 
+This workshop uses OpenAI's `gpt-4o-mini` for it's speed and cost effectiveness for demonstration purpose.
+
+> Explore more text models from [] or [Anthropic/Claude](https://docs.anthropic.com/en/docs/about-claude/models)
